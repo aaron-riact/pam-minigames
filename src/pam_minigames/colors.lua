@@ -1,9 +1,6 @@
--- Define color codes for terminal output
-local Colors = {}
-
-Colors.RED = "\27[31m"
-Colors.GREEN = "\27[32m"
-Colors.BLUE = "\27[34m"
-Colors.RESET = "\27[0m"
-
-return Colors
+PURPLE = '\27[95m'
+BLUE = '\27[94m'
+GREEN = '\27[92m'
+YELLOW = '\27[93m'
+RED = '\27[91m'
+ENDC = '\27[0m'

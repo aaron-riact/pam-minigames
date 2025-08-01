@@ -1,6 +1,1 @@
--- Define constants
-local Consts = {
-    ALLOWED_GROUPS = { "admin", "user", "guest" }
-}
-
-return Consts
+ALLOWED_GROUPS = { "fungames" }
