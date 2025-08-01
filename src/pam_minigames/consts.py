@@ -1,1 +1,0 @@
-ALLOWED_GROUPS = {"fungames"}
